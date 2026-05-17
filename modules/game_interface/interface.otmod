@@ -16,6 +16,7 @@ Module
     - game_prey
     - game_imbuing
     - game_imbuementtracker
+    - game_imbui
     - game_hotkeys
     - game_questlog
     - game_textmessage
@@ -44,7 +45,7 @@ Module
     - game_stash
     - game_healthcircle
     - game_shop
-    - game_screenshot
+    - game_notifications
     - game_highscore
     - game_blessing
     - game_store
@@ -53,6 +54,8 @@ Module
     - game_creatureinformation
     - game_rewardwall
     - game_forge
+    - game_wheel
+    - game_tutorial
     - game_inspect
     - game_wheel
 

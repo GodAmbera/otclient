@@ -57,6 +57,8 @@ namespace Proto
         GameServerSessionEnd = 24,
         GameServerStoreButtonIndicators = 25,
         GameServerBugReport = 26,
+        GameServerMultiOfflineTrainingDialog = 27,
+        GameServerNpcChatWindow = 28,
         GameServerPingBack = 29,
         GameServerPing = 30,
         GameServerChallenge = 31,
@@ -85,6 +87,7 @@ namespace Proto
         GameServerDetachPaperdoll = 61,
         GameServerFeatures = 67,
         GameServerFloorDescription = 75,
+        GameServerTaskBoard = 91,
 
         // original tibia ONLY
         GameServerWeaponProficiencyExperience = 92,
@@ -181,7 +184,7 @@ namespace Proto
         GameServerUnjustifiedStats = 183,
         GameServerPvpSituations = 184,
         GameServerBestiaryRefreshTracker = 185,
-        GameServerTaskHuntingBasicData = 186,
+        GameServerTaskHuntingBasicData = 186, // SoulSealsWindow 1520
         GameServerTaskHuntingData = 187,
         GameServerBosstiaryCooldownTimer = 189,
         GameServerFloorChangeUp = 190,
@@ -239,6 +242,7 @@ namespace Proto
         GameServerChannelEvent = 243,
         GameServerItemInfo = 244,
         GameServerPlayerInventory = 245,
+        GameServerInventoryImbuements = 96, // 0x60 - Inventory Imbuements opcode from server
         GameServerMarketEnter = 246,
         GameServerMarketLeave = 247, /* Unused */
         GameServerMarketDetail = 248,
@@ -271,6 +275,7 @@ namespace Proto
 
         // NOTE: add any custom opcodes in this range
         // 51 - 99
+        ClientTaskBoardAction = 95,
 
         // original tibia ONLY
         ClientImbuementDurations = 96,
@@ -286,11 +291,13 @@ namespace Proto
         ClientWalkSouthEast = 107,
         ClientWalkSouthWest = 108,
         ClientWalkNorthWest = 109,
+        ClientTutorialChangeVocation = 110,
         ClientTurnNorth = 111,
         ClientTurnEast = 112,
         ClientTurnSouth = 113,
         ClientTurnWest = 114,
         ClientGmTeleport = 115,
+        ClientStartOfflineTraining = 116,
         ClientEquipItem = 119,
         ClientMove = 120,
         ClientInspectNpcTrade = 121,
@@ -342,6 +349,8 @@ namespace Proto
         ClientBosstiaryRequestSlotInfo = 175,
         ClientBosstiaryRequestSlotAction = 176,
         ClientRequestHighscore = 177,
+        ClientSoulSealsAction = 186,
+        ClientWeaponProficiency = 179,
         ClientCancelAttackAndFollow = 190,
         ClientForgeEnter = 191,
         ClientForgeBrowseHistory = 192,
